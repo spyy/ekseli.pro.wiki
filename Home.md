@@ -2,18 +2,12 @@
 
 ## Ota koodista oma kopio ja julkaise siitä oma versio ilmaiseksi.
 
-Tämä on avointa lähdekoodia, ainoa vaatimus on että julkaiset muutetun koodin.
+Saat otettua palvelun omaan haltuusi ilman että kukaan lähettää siitä laskua.
+1. Tietosi säilyvät Google:n pilvessä.
+2. Microsoft säilyttää koodisi.
+3. Microsoft myös julkaisee webbi sivusi ilmaiseksi.
 
-Tee seuraavasti:
-1. Luo [GitHub](https://github.com/) tili.
-2. Kopio koodi uudelle tilillesi "fork".
-3. Kysy kehittäjiltä konfigurointi tiedostot.
-4. Muuta konfiguroint tiedosto omaa Google Cloud projektia vastaaviksi
-5. Tee GitHub webbisivu joka on myös ilmainen.
-
-Voit kysyä haltuunotossa apua kehittäjiltä.
-
-Kehittäjät myös tekevät tarvitsemasi muutokset.
+Ota yhteyttä kehittäjiin alla olevalta listalta.
 
 ## Kehittäjät
 * sami.pyy@gmail.com
