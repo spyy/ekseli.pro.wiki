@@ -1,4 +1,7 @@
 # Ekseli Pro
 
-Sovellus ei kerää käyttäjiltä mitään tietoja.
+Sovellus ei kerää käyttäjiltä tietoja.
+
+Sovellus tarjoaa käyttöliittymän käyttäjän Google Sheets tiedostoihin Google Drive palvelussa.
+
 
