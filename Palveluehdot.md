@@ -2,4 +2,4 @@
 
 Sovellus ei vastaa käyttäjän tietojen säilyttämisestä.
 
-Sovellus tarjoaa vain käyttöliittymän käyttäjän tietoihin Google Drive palvelussa.
+Sovellus tarjoaa käyttöliittymän Google Sheets tiedostoihin Google Drive palvelussa.
